@@ -49,6 +49,8 @@ then it should be updated as follows:
 ;; Package-Requires: ((dash "2.18.0"))
 ```
 
+Any calls to `(require 'dash-functional)` or similar should be removed from your package, and replaced with `(require 'dash)`.
+
 # What do I do? (Users)
 
 If you use any packages that still depend on `dash-functional`, either directly or indirectly, then you will have to wait until all of them have transitioned away from it before you can remove it.  See [`(info "(emacs) Package Installation")`](https://www.gnu.org/software/emacs/manual/html_node/emacs/Package-Installation.html#index-package-requirements).
