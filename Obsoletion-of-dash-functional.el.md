@@ -17,7 +17,7 @@ Now that `dash` itself depends on Emacs version 24 or later, there is no longer 
 
 # Transition plan
 
-All the definitions in `dash-functional` will be moved into `dash`.  The contents of `dash-functional` will be replaced with a deprecation warning.
+All the definitions in `dash-functional` will be **moved** (not copied) into `dash`.  The entire contents of `dash-functional` will be replaced with a deprecation warning.
 
 The first release of `dash` to contain all definitions from `dash-functional` will be version `2.18.0`.
 
