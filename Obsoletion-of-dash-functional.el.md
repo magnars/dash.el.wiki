@@ -2,8 +2,6 @@
 
 * [Background](#background)
 * [Transition plan](#transition-plan)
-  * [GNU ELPA](#gnu-elpa)
-  * [MELPA](#melpa)
 * [What do I do? (Maintainers)](#what-do-i-do-maintainers)
 * [What do I do? (Users)](#what-do-i-do-users)
 
@@ -17,21 +15,15 @@ Now that `dash` itself depends on Emacs version 24 or later, there is no longer 
 
 # Transition plan
 
-All the definitions in `dash-functional` will be **moved** (not copied) into `dash`, and will be replaced with a deprecation warning.
+All definitions in `dash-functional` will be **moved** (not copied) into `dash`, and will be replaced with a deprecation warning.
 
 The first release of `dash` to contain all definitions from `dash-functional` will be version `2.18.0`.
 
-For backward compatibility, `dash` will [provide both named features](https://www.gnu.org/software/emacs/manual/html_node/elisp/Named-Features.html) `dash` and `dash-functional`.
+The first release of `dash-functional` to depend on `dash` version `2.18.0` will be version `1.3.0`.
 
-### GNU ELPA
+Both releases will happen simultaneously.
 
-Historically, GNU ELPA distributed both libraries `dash.el` and `dash-functional.el` under the `dash` package, so no special considerations are required other than the transition plan outlined above.
-
-### MELPA
-
-Since MELPA has historically distributed `dash-functional` as a separate package, with its own set of dependent packages, a transitional but deprecated `dash-functional` package must continue to exist for backward compatibility.
-
-This will be achieved by freezing an upcoming `dash-functional` version `1.3.0` and continuing to serve that.  This transitional package will cease to be maintained, and its commentary will advise switching to `dash` version `2.18.0` or later instead.
+The near-empty transitional `dash-functional` package will remain unmaintained, but will exist for backward compatibility for an indefinite period of time before finally being removed from GNU ELPA and MELPA.
 
 # What do I do? (Maintainers)
 
