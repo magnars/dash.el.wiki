@@ -1,4 +1,4 @@
-# For users and maintainers of packages that use Dash
+# For users of Dash
 
 * [Obsoletion of `dash-functional.el`](https://github.com/magnars/dash.el/wiki/Obsoletion-of-dash-functional.el)
 
