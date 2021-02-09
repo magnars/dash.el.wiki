@@ -1,10 +1,10 @@
-* [X] Triage open issues and pull requests for inclusion in release.
+* [X] Triage [open issues](https://github.com/magnars/dash.el/issues) and [pull requests](https://github.com/magnars/dash.el/pulls) for inclusion in release.
 * [X] Ensure package metadata is up to date:
   * [X] `Copyright` and license notices.
-  * [X] Announcements of user-visible changes since last release in `NEWS.md`.
+  * [X] Announcements of user-visible changes since last release in [`NEWS.md`](https://github.com/magnars/dash.el/blob/master/NEWS.md).
 * [X] Bump `Version` library header.
-* [ ] Create annotated and signed Git tag with bumped version.
+* [ ] Create [annotated and signed Git tag](https://github.com/magnars/dash.el/issues/152) with bumped version.
 * [ ] Update GitHub metadata accordingly:
-  * [ ] Create release based on bumped tag with relevant announcements from `NEWS.md`.
-  * [ ] Close bumped project and milestone.
+  * [ ] [Create release](https://github.com/magnars/dash.el/releases) based on bumped tag with relevant announcements from `NEWS.md`.
+  * [ ] Close bumped [project](https://github.com/magnars/dash.el/projects) and [milestone](https://github.com/magnars/dash.el/milestones).
 * [ ] Verify that installing latest release from GNU ELPA, MELPA Stable, and MELPA works.
