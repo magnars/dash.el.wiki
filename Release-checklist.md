@@ -5,6 +5,6 @@
 * [X] Bump `Version` library header.
 * [X] Create [annotated and signed Git tag](https://github.com/magnars/dash.el/issues/152) with bumped version.
 * [ ] Update GitHub metadata accordingly:
-  * [ ] [Create release](https://github.com/magnars/dash.el/releases) based on bumped tag with relevant announcements from `NEWS.md`.
+  * [X] [Create release](https://github.com/magnars/dash.el/releases) based on bumped tag with relevant announcements from `NEWS.md`.
   * [ ] Close bumped [project](https://github.com/magnars/dash.el/projects) and [milestone](https://github.com/magnars/dash.el/milestones).
 * [ ] Verify that installing latest release from GNU ELPA, MELPA Stable, and MELPA works.
