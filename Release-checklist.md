@@ -7,4 +7,7 @@
 * [ ] Update GitHub metadata accordingly:
   * [X] [Create release](https://github.com/magnars/dash.el/releases) based on bumped tag with relevant announcements from `NEWS.md`.
   * [ ] Close bumped [project](https://github.com/magnars/dash.el/projects) and [milestone](https://github.com/magnars/dash.el/milestones).
-* [ ] Verify that installing latest release from GNU ELPA, MELPA Stable, and MELPA works.
+* [ ] Verify that installing latest release works:
+  * [X] GNU ELPA.
+  * [ ] MELPA Stable.
+  * [ ] MELPA.
