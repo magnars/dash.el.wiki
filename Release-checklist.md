@@ -9,5 +9,5 @@
   * [ ] Close bumped [project](https://github.com/magnars/dash.el/projects) and [milestone](https://github.com/magnars/dash.el/milestones).
 * [ ] Verify that installing latest release works:
   * [X] GNU ELPA.
-  * [ ] MELPA Stable.
+  * [X] MELPA Stable.
   * [ ] MELPA.
