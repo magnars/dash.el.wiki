@@ -1,7 +1,7 @@
 * [X] Triage [open issues](https://github.com/magnars/dash.el/issues) and [pull requests](https://github.com/magnars/dash.el/pulls) for inclusion in release.
-* [ ] Ensure package metadata is up to date:
-  * [ ] `Copyright` and license notices.
-  * [ ] Announcements of user-visible changes since last release in [`NEWS.md`](https://github.com/magnars/dash.el/blob/master/NEWS.md).
+* [X] Ensure package metadata is up to date:
+  * [X] `Copyright` and license notices.
+  * [X] Announcements of user-visible changes since last release in [`NEWS.md`](https://github.com/magnars/dash.el/blob/master/NEWS.md).
 * [ ] Bump `Version` library header.
 * [ ] Create [annotated and signed Git tag](https://github.com/magnars/dash.el/issues/152) with bumped version.
 * [ ] Update GitHub metadata accordingly:
