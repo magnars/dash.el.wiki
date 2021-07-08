@@ -2,10 +2,10 @@
 * [X] Ensure package metadata is up to date:
   * [X] `Copyright` and license notices.
   * [X] Announcements of user-visible changes since last release in [`NEWS.md`](https://github.com/magnars/dash.el/blob/master/NEWS.md).
-* [ ] Bump `Version` library header and regenerate docs.
-* [ ] Create [annotated and signed Git tag](https://github.com/magnars/dash.el/issues/152) with bumped version.
+* [X] Bump `Version` library header and regenerate docs.
+* [X] Create [annotated and signed Git tag](https://github.com/magnars/dash.el/issues/152) with bumped version.
 * [ ] Update GitHub metadata accordingly:
-  * [ ] [Create release](https://github.com/magnars/dash.el/releases) based on bumped tag with relevant announcements from `NEWS.md`.
+  * [X] [Create release](https://github.com/magnars/dash.el/releases) based on bumped tag with relevant announcements from `NEWS.md`.
 
     For what to include see e.g.:
     - [`(info "(maintain) Announcements")`](https://www.gnu.org/prep/maintain/html_node/Announcements.html)
